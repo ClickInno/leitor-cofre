@@ -1,7 +1,14 @@
 {
   "settings": {
+    "onedrive": true,
     "onedriveClientId": "6b3ba114-578a-45fa-8cbd-60212aa26d21",
-    "onedriveTenantId": "consumers"
+    "onedriveTenantId": "consumers",
+    "shortLivedStorageToken": true,
+    "idleMinutes": 5,
+    "canOpenDemo": false,
+    "dropbox": false,
+    "gdrive": false,
+    "webdav": false
   },
   "files": [
     {
