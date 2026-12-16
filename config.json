@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "onedriveClientId": "6b3ba114-578a-45fa-8cbd-60212aa26d21",
+    "onedriveTenantId": "consumers"
+  },
+  "files": [
+    {
+      "storage": "onedrive",
+      "name": "Meu Cofre OneDrive",
+      "path": "/drive/root:/CofreKeePass/cofre_sync.kdbx"
+    }
+  ]
+}
